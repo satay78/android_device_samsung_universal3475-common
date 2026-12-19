@@ -193,3 +193,8 @@ WIFI_DRIVER_FW_PATH_STA          := "/vendor/etc/wifi/bcmdhd_sta.bin"
 WIFI_DRIVER_FW_PATH_AP           := "/vendor/etc/wifi/bcmdhd_apsta.bin"
 WIFI_BAND                        := 802_11_ABG
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
+
+# Touch KeyDisabler HAL is unavailable on gteslte.
+ifneq ($(TARGET_DEVICE),gteslte)
+DEVICE_MANIFEST_FILE += $(COMMON_PATH)/touch_manifest.xml
+endif
