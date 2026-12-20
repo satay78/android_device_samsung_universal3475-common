@@ -298,7 +298,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # TextClassifier
 PRODUCT_PACKAGES += \
-    textclassifier.bundle1
 
 # Touch features
 PRODUCT_PACKAGES += \
