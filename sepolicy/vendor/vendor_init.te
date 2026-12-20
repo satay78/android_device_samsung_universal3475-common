@@ -8,3 +8,6 @@ set_prop(vendor_init, vendor_audio_prop)
 # For ro.ril.* properties
 set_prop(vendor_init, radio_prop)
 set_prop(vendor_init, vendor_radio_prop)
+
+# Tune VM memory and writeback knobs from the vendor init scripts
+allow vendor_init { proc_vm proc_dirty }:file w_file_perms;
