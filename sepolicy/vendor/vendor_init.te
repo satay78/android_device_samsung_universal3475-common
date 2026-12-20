@@ -9,3 +9,6 @@ set_prop(vendor_init, vendor_audio_prop)
 # For ro.ril.* properties
 set_prop(vendor_init, radio_prop)
 set_prop(vendor_init, vendor_radio_prop)
+
+# on boot memory tuning in init.target.rc (/proc/sys/vm/*)
+allow vendor_init proc_vm:file w_file_perms;
