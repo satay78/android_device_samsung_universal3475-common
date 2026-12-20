@@ -115,6 +115,11 @@ ifneq ($(TARGET_DEVICE),gteslte)
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/touch_manifest.xml
 endif
 
+# Radio slot2 comes from ril-daemon1, which runs only on dual-SIM devices.
+ifneq ($(TARGET_DEVICE),gteslte)
+DEVICE_MANIFEST_FILE += $(COMMON_PATH)/radio_slot2_manifest.xml
+endif
+
 # Menfd
 TARGET_HAS_MEMFD_BACKPORT := true
 
