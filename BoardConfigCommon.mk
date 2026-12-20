@@ -110,6 +110,11 @@ endif
 # Manifest
 DEVICE_MANIFEST_FILE := $(COMMON_PATH)/manifest.xml
 
+# Touch KeyDisabler HAL is unavailable on gteslte.
+ifneq ($(TARGET_DEVICE),gteslte)
+DEVICE_MANIFEST_FILE += $(COMMON_PATH)/touch_manifest.xml
+endif
+
 # Menfd
 TARGET_HAS_MEMFD_BACKPORT := true
 
