@@ -53,3 +53,6 @@ allow gpsd hwservicemanager:binder call;
 allow gpsd hwservicemanager_prop:file { open read getattr};
 
 r_dir_file(hwservicemanager, gpsd)
+
+# Wakelocks through the system suspend HAL (android.system.suspend@1.0)
+wakelock_use(gpsd)
