@@ -64,6 +64,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
 	android.hardware.camera.provider@2.5-service \
 	camera.universal3475
+PRODUCT_SYSTEM_PROPERTIES += \
+	media.stagefright.legacyencoder=true \
+	media.stagefright.less-secure=true
 
 # ConfigStore
 PRODUCT_PACKAGES += \

@@ -154,6 +154,8 @@ TARGET_POWERHAL_VARIANT := samsung
 # Sensors
 TARGET_NO_SENSOR_PERMISSION_CHECK := true
 
+TARGET_HAS_LEGACY_CAMERA_HAL1 := true
+
 # Shim
 TARGET_LD_SHIM_LIBS += \
     /system/lib/libcamera_client.so|/vendor/lib/libcamera_client_shim.so \
