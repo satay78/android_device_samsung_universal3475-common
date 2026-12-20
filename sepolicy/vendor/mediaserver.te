@@ -10,3 +10,6 @@ allow mediaserver camera_device:chr_file rw_file_perms;
 # Snap permissions
 allow mediaserver sensorservice_service:service_manager find;
 allow mediaserver system_server:unix_stream_socket rw_stream_socket_perms;
+
+# Camera service runs in mediaserver with the legacy HAL1 build
+hal_client_domain(mediaserver, hal_camera)
