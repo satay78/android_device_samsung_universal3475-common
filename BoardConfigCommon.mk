@@ -102,6 +102,11 @@ TARGET_USES_UNIVERSAL_LIBHWJPEG := true
 # Manifest
 DEVICE_MANIFEST_FILE := $(COMMON_PATH)/manifest.xml
 
+# Touch KeyDisabler HAL is unavailable on gteslte.
+ifneq ($(TARGET_DEVICE),gteslte)
+DEVICE_MANIFEST_FILE += $(COMMON_PATH)/touch_manifest.xml
+endif
+
 # Network Routing
 TARGET_NEEDS_NETD_DIRECT_CONNECT_RULE := true
 
