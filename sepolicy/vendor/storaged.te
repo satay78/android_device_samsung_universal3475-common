@@ -1,3 +1,0 @@
-# /sys/devices/13540000.dwmmc0/.../block/mmcblk0/stat (relabelled sysfs_mmc in genfs_contexts)
-allow storaged sysfs_mmc:dir search;
-allow storaged sysfs_mmc:file r_file_perms;
