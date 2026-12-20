@@ -10,6 +10,9 @@ allow init sec_efs_file:dir mounton;
 # Allow init to bind mount over system files
 allow init system_file:file mounton;
 
+# Allow init to bind mount the T377W GPS config over /vendor/etc/gps.{xml,conf}
+allow init vendor_configs_file:file mounton;
+
 # Allow init to bind mount telephony databases for rild
 allow init radio_data_file:dir mounton;
 
