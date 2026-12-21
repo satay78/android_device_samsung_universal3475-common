@@ -23,4 +23,4 @@ hal_client_domain(mediaserver, hal_camera)
 
 # libexynoscameraexternal.so (HAL1 camera, loaded in mediaserver) looks up ro.build.PDA and
 # ro.csc.sales_code; mediaserver could read them while they were default_prop, keep that.
-get_prop(mediaserver, vendor_secril_prop)
+get_prop(mediaserver, vendor_secril_camera_prop)
