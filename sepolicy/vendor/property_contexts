@@ -43,3 +43,19 @@ persist.ril.                    u:object_r:vendor_radio_prop:s0
 rild.libargs                    u:object_r:vendor_radio_prop:s0
 ro.smps.enable                  u:object_r:vendor_radio_prop:s0
 ro.telephony.get_imsi_from_sim  u:object_r:telephony_config_prop:s0
+
+# Samsung RIL: names libsec-ril.so looks up that fell under platform system_prop prefixes
+# (dev., net., persist.sys., sys.); no platform code names them
+dev.silentlog.on                  u:object_r:vendor_secril_prop:s0 exact string
+net.temp.mtu                      u:object_r:vendor_secril_prop:s0 exact string
+net.tether.always                 u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.e911                  u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.e911.gcf              u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.members.logging       u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.omc_path              u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.omcnw_path            u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.softsim.status        u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.ut                    u:object_r:vendor_secril_prop:s0 exact string
+sys.default.data.phoneid          u:object_r:vendor_secril_prop:s0 exact string
+sys.deviceOffReq                  u:object_r:vendor_secril_prop:s0 exact string
+sys.ims.is_volte_active           u:object_r:vendor_secril_prop:s0 exact string
