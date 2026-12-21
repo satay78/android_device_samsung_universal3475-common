@@ -78,6 +78,12 @@ allow rild alarm_device:chr_file rw_file_perms;
 # Silence system_prop read denials
 dontaudit rild system_prop:file read;
 
+# libsec-ril.so stats /data/user_de/0 on the way to com.android.providers.telephony/opname.db
+# (a Samsung CSC database that LineageOS does not ship). /data/user_de/0 carries the user's MLS
+# categories, so no allow rule would pass for rild (not mlstrustedsubject), and rild has no business
+# in another app's data. Silence the one getattr per boot.
+dontaudit rild system_data_file:dir getattr;
+
 # Allow rild to read and change vendor props
 get_prop(rild, vendor_default_prop)
 set_prop(rild, vendor_radio_prop)
