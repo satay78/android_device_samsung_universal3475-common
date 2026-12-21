@@ -6,3 +6,7 @@ type modemloader_prop, property_type;
 
 # mobicore (tee)
 type tee_prop, property_type;
+
+# Android 10 property context compatibility
+type telephony_config_prop, property_type;
+type vendor_radio_prop, property_type;
