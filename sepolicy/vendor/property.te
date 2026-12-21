@@ -15,3 +15,6 @@ vendor_internal_prop(vendor_radio_prop)
 
 # WiFi
 vendor_internal_prop(vendor_wifi_prop)
+
+# Samsung RIL (libsec-ril.so) lookups that fell through to default_prop
+vendor_restricted_prop(vendor_secril_prop)

@@ -43,3 +43,21 @@ persist.ril.                    u:object_r:vendor_radio_prop:s0
 rild.libargs                    u:object_r:vendor_radio_prop:s0
 ro.smps.enable                  u:object_r:vendor_radio_prop:s0
 ro.telephony.get_imsi_from_sim  u:object_r:telephony_config_prop:s0
+
+# Samsung RIL: names libsec-ril.so looks up that had no label (default_prop)
+lte.ktfwing.com                  u:object_r:vendor_secril_prop:s0 exact string
+persist.ims.gcfmode              u:object_r:vendor_secril_prop:s0 exact string
+persist.log.seclevel             u:object_r:vendor_secril_prop:s0 exact string
+radio.log                        u:object_r:vendor_secril_prop:s0 exact string
+radio.sim.acc                    u:object_r:vendor_secril_prop:s0 exact string
+ro.build.PDA                     u:object_r:vendor_secril_prop:s0 exact string
+ro.carrierid.param.offset        u:object_r:vendor_secril_prop:s0 exact string
+ro.csc.country_code              u:object_r:vendor_secril_prop:s0 exact string
+ro.csc.countryiso_code           u:object_r:vendor_secril_prop:s0 exact string
+ro.csc.omcnw_code                u:object_r:vendor_secril_prop:s0 exact string
+ro.csc.sales_code                u:object_r:vendor_secril_prop:s0 exact string
+ro.debug_level                   u:object_r:vendor_secril_prop:s0 exact string
+ro.factory.factory_binary        u:object_r:vendor_secril_prop:s0 exact string
+ro.multisim.simslotcount         u:object_r:vendor_secril_prop:s0 exact string
+ro.omcnw.param.offset            u:object_r:vendor_secril_prop:s0 exact string
+ro.use_data_netmgrd              u:object_r:vendor_secril_prop:s0 exact string
