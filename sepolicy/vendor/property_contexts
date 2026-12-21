@@ -44,6 +44,13 @@ rild.libargs                    u:object_r:vendor_radio_prop:s0
 ro.smps.enable                  u:object_r:vendor_radio_prop:s0
 ro.telephony.get_imsi_from_sim  u:object_r:telephony_config_prop:s0
 
+# radio names set from vendor build.prop (vendor_init); read by rild (libril, libsec-ril)
+persist.radio.sib16_support       u:object_r:vendor_radio_prop:s0 exact string
+ro.ril.force_eri_from_xml         u:object_r:vendor_radio_prop:s0 exact string
+ro.ril.gprsclass                  u:object_r:vendor_radio_prop:s0 exact string
+ro.ril.hsxpa                      u:object_r:vendor_radio_prop:s0 exact string
+ro.ril.telephony.mqanelements     u:object_r:vendor_radio_prop:s0 exact string
+
 # Samsung RIL: names libsec-ril.so looks up that fell under platform system_prop prefixes
 # (dev., net., persist.sys., sys.); no platform code names them
 dev.silentlog.on                  u:object_r:vendor_secril_prop:s0 exact string
