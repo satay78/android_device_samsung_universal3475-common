@@ -60,6 +60,22 @@ ro.multisim.simslotcount         u:object_r:vendor_secril_prop:s0 exact string
 ro.omcnw.param.offset            u:object_r:vendor_secril_prop:s0 exact string
 ro.use_data_netmgrd              u:object_r:vendor_secril_prop:s0 exact string
 
+# Samsung RIL: names libsec-ril.so looks up that fell under platform system_prop prefixes
+# (dev., net., persist.sys., sys.); no platform code names them
+dev.silentlog.on                 u:object_r:vendor_secril_prop:s0 exact string
+net.temp.mtu                     u:object_r:vendor_secril_prop:s0 exact string
+net.tether.always                u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.e911                 u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.e911.gcf             u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.members.logging      u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.omc_path             u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.omcnw_path           u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.softsim.status       u:object_r:vendor_secril_prop:s0 exact string
+persist.sys.ut                   u:object_r:vendor_secril_prop:s0 exact string
+sys.default.data.phoneid         u:object_r:vendor_secril_prop:s0 exact string
+sys.deviceOffReq                 u:object_r:vendor_secril_prop:s0 exact string
+sys.ims.is_volte_active          u:object_r:vendor_secril_prop:s0 exact string
+
 # Samsung RIL names the camera HAL1 library (libexynoscameraexternal.so) also looks up
 ro.build.PDA                     u:object_r:vendor_secril_camera_prop:s0 exact string
 ro.csc.sales_code                u:object_r:vendor_secril_camera_prop:s0 exact string
