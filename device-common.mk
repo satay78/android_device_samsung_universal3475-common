@@ -47,11 +47,6 @@ PRODUCT_PRODUCT_PROPERTIES := \
 	persist.adb.nonblocking_ffs=0 \
 	ro.adb.nonblocking_ffs=0
 
-# APEX: ship every APEX uncompressed in /system. A decompressed APEX lives on
-# /data and apexd mounts it on dm-verity, which this kernel lacks
-# (CONFIG_DM_VERITY is not set); pre-installed APEXes mount on plain loop.
-PRODUCT_COMPRESSED_APEX := false
-
 # APN configs (from N975FXXS9HWHA)
 PRODUCT_COPY_FILES += \
 	$(COMMON_PATH)/configs/ril/apns-conf.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/apns-conf.xml
