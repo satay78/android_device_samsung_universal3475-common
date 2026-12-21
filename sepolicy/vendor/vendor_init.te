@@ -5,8 +5,7 @@ allow vendor_init radio_data_file:dir { create setattr search write add_name rem
 
 set_prop(vendor_init, vendor_audio_prop)
 
-# For ro.ril.* properties
-set_prop(vendor_init, radio_prop)
+# For the vendor radio properties, ro.ril.* included
 set_prop(vendor_init, vendor_radio_prop)
 
 # Tune VM memory and writeback knobs from the vendor init scripts
