@@ -10,5 +10,4 @@ cc_library_shared {
         "libutils",
     ],
 
-    vendor: true,
 }
