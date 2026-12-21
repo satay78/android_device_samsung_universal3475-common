@@ -61,3 +61,6 @@ ro.factory.factory_binary        u:object_r:vendor_secril_prop:s0 exact string
 ro.multisim.simslotcount         u:object_r:vendor_secril_prop:s0 exact string
 ro.omcnw.param.offset            u:object_r:vendor_secril_prop:s0 exact string
 ro.use_data_netmgrd              u:object_r:vendor_secril_prop:s0 exact string
+
+# libsecril_shim: one-time record of the first pthread_mutexattr_settype call
+vendor.ril.secril_shim.settype   u:object_r:vendor_radio_prop:s0 exact string
