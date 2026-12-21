@@ -181,7 +181,6 @@ TARGET_VENDOR_PROP += $(COMMON_PATH)/vendor.prop
 
 # SELinux
 BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
-SELINUX_IGNORE_NEVERALLOWS := true
 
 # Vendor security patch level (from G550FYXXU1CRF1)
 VENDOR_SECURITY_PATCH := 2018-04-01
