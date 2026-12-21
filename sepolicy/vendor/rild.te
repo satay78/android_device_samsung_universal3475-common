@@ -90,3 +90,4 @@ set_prop(rild, vendor_radio_prop)
 
 # Samsung RIL property lookups (libsec-ril.so)
 get_prop(rild, vendor_secril_prop)
+get_prop(rild, vendor_secril_camera_prop)

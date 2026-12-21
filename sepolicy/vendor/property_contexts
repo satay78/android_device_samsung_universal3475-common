@@ -50,17 +50,19 @@ persist.ims.gcfmode              u:object_r:vendor_secril_prop:s0 exact string
 persist.log.seclevel             u:object_r:vendor_secril_prop:s0 exact string
 radio.log                        u:object_r:vendor_secril_prop:s0 exact string
 radio.sim.acc                    u:object_r:vendor_secril_prop:s0 exact string
-ro.build.PDA                     u:object_r:vendor_secril_prop:s0 exact string
 ro.carrierid.param.offset        u:object_r:vendor_secril_prop:s0 exact string
 ro.csc.country_code              u:object_r:vendor_secril_prop:s0 exact string
 ro.csc.countryiso_code           u:object_r:vendor_secril_prop:s0 exact string
 ro.csc.omcnw_code                u:object_r:vendor_secril_prop:s0 exact string
-ro.csc.sales_code                u:object_r:vendor_secril_prop:s0 exact string
 ro.debug_level                   u:object_r:vendor_secril_prop:s0 exact string
 ro.factory.factory_binary        u:object_r:vendor_secril_prop:s0 exact string
 ro.multisim.simslotcount         u:object_r:vendor_secril_prop:s0 exact string
 ro.omcnw.param.offset            u:object_r:vendor_secril_prop:s0 exact string
 ro.use_data_netmgrd              u:object_r:vendor_secril_prop:s0 exact string
+
+# Samsung RIL names the camera HAL1 library (libexynoscameraexternal.so) also looks up
+ro.build.PDA                     u:object_r:vendor_secril_camera_prop:s0 exact string
+ro.csc.sales_code                u:object_r:vendor_secril_camera_prop:s0 exact string
 
 # libsecril_shim: one-time record of the first pthread_mutexattr_settype call
 vendor.ril.secril_shim.settype   u:object_r:vendor_radio_prop:s0 exact string
