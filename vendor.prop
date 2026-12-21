@@ -34,6 +34,7 @@ net.tcp.default_init_rwnd=60
 
 # Radio
 rild.libargs=-d /dev/ttyS0
+vendor.rild.libargs=-d /dev/ttyS0
 ro.ril.force_eri_from_xml=true
 ro.ril.gprsclass=10
 ro.ril.hsxpa=1
